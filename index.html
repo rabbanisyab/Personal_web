@@ -1,176 +1,810 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Haya Rabbani Syabana — Personal Web</title>
-  <meta name="description" content="Personal website Haya Rabbani Syabana — portfolio, about, contact." />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="container">
-    <header class="fade-in">
-      <div class="brand">
-        <div class="logo">HR</div>
-        <div>
-          <h1 style="font-size:16px;margin:0">Haya Rabbani Syabana</h1>
-          <div style="font-size:12px;color:var(--muted)">Frontend Web & UI/UX Design</div>
-        </div>
-      </div>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <nav aria-label="Main navigation">
-        <a href="#home">Beranda</a>
-        <a href="#about">Tentang</a>
-        <a href="#projects">Projek</a>
-        <a href="#contact">Kontak</a>
+  <title>Haya Rabbani Syabana | Portfolio</title>
+
+  <meta name="description" content="Personal portfolio Haya Rabbani Syabana, Computer Science Student interested in Web Development and UI/UX Design.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="container navbar">
+
+      <a href="#home" class="brand">
+        <span class="brand-logo">HR</span>
+        <span>Haya Rabbani Syabana<span class="purple-text">.</span></span>
+      </a>
+
+      <nav id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
-      <button class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
-    </header>
+      <a href="#contact" class="nav-contact">Let's Talk</a>
 
-    <main>
-      <section id="home" class="hero">
-        <div class="hero-card fade-in">
-          <h2>Halo — Saya Haya</h2>
-          <p>Saya belajar pemrograman dan UI/UX desain, dan saya suka membuat antarmuka yang rapi dan nyaman digunakan.</p>
-          <a class="cta" href="#contact">Hubungi Saya</a>
+      <button class="menu-btn" aria-label="Buka menu"
+        aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-          <div style="margin-top:18px">
-            <div class="cards">
-              <div class="card">
-                <h4>Keahlian</h4>
-                <div class="skills">
-                  <span class="skill">HTML</span>
-                  <span class="skill">CSS</span>
-                  <span class="skill">Python</span>
-                  <span class="skill">C/C++</span>
-                </div>
-              </div>
+    </div>
+  </header>
 
-              <div class="card">
-                <h4>Pengalaman</h4>
-                <p class="muted">Mengerjakan project pribadi, tugas sekolah, dan tugas kampus, fokus pada front-end dan layout.</p>
-              </div>
 
-              <div class="card">
-                <h4>Pendidikan</h4>
-                <p class="muted">Mahasiswa Ilmu Komputer di UPN Veteran Jakarta</p>
-              </div>
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero section">
+
+      <div class="container hero-layout">
+
+        <div class="hero-content reveal">
+
+          <span class="hero-label">
+            WELCOME TO MY PERSONAL PORTFOLIO
+          </span>
+
+          <h1>
+            Hello, I'm
+            <span class="gradient-text">Haya Rabbani Syabana</span>
+          </h1>
+
+          <h2>
+            Web Developer <span class="and-text">-</span> System Analyst <span class="and-text">-</span>
+            UI/UX Design Enthusiast
+          </h2>
+
+          <p class="hero-description">
+            Saya tertarik dengan dunia pemrograman dan desain UI/UX.
+            Saya senang membangun website, merancang antarmuka,
+            serta mengeksplorasi ide kreatif menjadi pengalaman
+            digital yang menarik dan mudah digunakan.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Projects <span>↗</span>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-social">
+            <span>Find me on</span>
+
+            <a href="LINK_GITHUB" target="_blank"
+              rel="noopener noreferrer">GitHub</a>
+
+            <a href="LINK_LINKEDIN" target="_blank"
+              rel="noopener noreferrer">LinkedIn</a>
+          </div>
+
+        </div>
+
+
+        <div class="hero-visual reveal">
+
+          <div class="visual-decoration decoration-one"></div>
+          <div class="visual-decoration decoration-two"></div>
+
+          <div class="profile-card clay-card">
+
+            <div class="profile-top">
+              <span class="status-dot"></span>
+              <span>Available for Learning & Collaboration</span>
+            </div>
+
+            <div class="profile-image">
+              <img src="img/saya.jpg" alt="Foto Haya Rabbani Syabana">
+            </div>
+
+            <h3>Haya Rabbani Syabana</h3>
+
+            <p>Computer Science Student</p>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-info">
+              <span>Based in</span>
+              <strong>Indonesia</strong>
+            </div>
+
+            <div class="profile-info">
+              <span>Focus</span>
+              <strong>Web & UI/UX</strong>
+            </div>
+
+          </div>
+
+          <div class="floating-card floating-one">
+            <span class="floating-icon">01</span>
+            <div>
+              <strong>Creative</strong>
+              <small>Design & Ideas</small>
             </div>
           </div>
+
+          <div class="floating-card floating-two">
+            <span class="floating-icon">02</span>
+            <div>
+              <strong>Developer</strong>
+              <small>Building Projects</small>
+            </div>
+          </div>
+
         </div>
 
-        <aside class="profile fade-in">
-          <img class="avatar" src="img/saya.jpg">
-          <h3>Haya Rabbani</h3>
-          <p class="muted">Frontend Web & UI/UX Design</p>
-          <div style="margin-top:10px">
-            <a href="#projects" style="text-decoration:none" class="cta">Lihat Projek</a>
-          </div>
-        </aside>
-      </section>
-
-      <section id="about" class="fade-in">
-        <div class="hero-card">
-          <h3>Tentang Saya</h3>
-          <p class="muted">Nama saya Haya Rabbani Syabana Mahasiswa Ilmu Komputer di Universitas Pembangunan Nasional Veteran Jakarta. Saya seseorang yang suka mempelajari hal baru. Saya tertarik dengan dunia web dan UI karena saya menikmati proses merancang tampilan yang bersih dan mudah digunakan.
-          Di luar itu, saya juga suka hal-hal yang tenang: musik yang soft, desain yang minimalis, dan eksplorasi ide-ide kecil yang muncul tiba-tiba.
-          Website ini saya buat sebagai ruang kecil untuk mengenalkan diri, menampilkan project yang saya kerjakan, dan mencatat perjalanan saya dalam belajar dan berkembang.</p>
-
-          <h4 style="margin-top:14px">Skill Lainnya</h4>
-          <div class="skills" style="margin-top:8px">
-            <span class="skill">Github</span>
-            <span class="skill">Figma</span>
-            <span class="skill">Bootstrap</span>
-            <span class="skill">Laravel</span>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="fade-in">
-        <h3>Projek</h3>
-        <div class="projects" style="margin-top:12px">
-          <div class="project">
-            <img src="img/project1.png" alt="" class="project-img">
-            <h4>Portfolio Sederhana</h4>
-            <p class="muted">Website ini adalah portfolio sederhana saya — dibuat dengan HTML, CSS, dan sedikit JavaScript.</p>
-          </div>
-          <div class="project">
-            <img src="img/Project2.png" alt="" class="project-img">
-            <h4>Aplikasi Hosting Web & Cek Domain</h4>
-            <p class="muted">Aplikasi ini adalah sistem hosting web sederhana yang dilengkapi fitur pengecekan domain. Dibangun menggunakan Laravel dan Bootstrap.</p>
-          </div>
-          <div class="project">
-            <img src="img/project3.png" alt="" class="project-img">
-            <h4>Aplikasi ToDo</h4>
-            <p class="muted">Aplikasi Web untuk mencatat, mengelola, dan menandai tugas harian. Dibuat menggunakan HTML, CSS, dan Python.</p>
-          </div>
-          <div class="project">
-            <img src="img/project4.png" alt="" class="project-img">
-            <h4>Aplikasi ToDo</h4>
-            <p class="muted">Aplikasi Web sederhana untuk mencatat dan memantau tabungan harian. Dibangun dengan HTML, CSS, dan Python.</p>
-          </div>
-          <div class="project">
-            <img src="img/project5.png" alt="" class="project-img">
-            <h4>Desain Aplikasi E-Ticket SejukPool</h4>
-            <p class="muted">Sistem pemesanan tiket digital untuk Wisata Kolam Berenang. Dikembangkan menggunakan Laravel, blade php, dan Bootstrap.</p>
-          </div>
-        </div>
-      </section>
-      <section id="gallery">
-        <h3>All Gallery Project</h3>
-
-        <div class="gallery-scroll">
-          <img src="img/project1.png" class="gimg">
-          <img src="img/Project2.png" class="gimg">
-          <img src="img/project21.png" class="gimg">
-          <img src="img/project3.png" class="gimg">
-          <img src="img/project4.png" class="gimg">
-          <img src="img/project5.png" class="gimg">
-          <img src="img/project51.png" class="gimg">
-        </div>
-      </section>
-
-      <!-- Modal -->
-      <div id="imgModal" class="modal hidden">
-        <span id="closeModal">&times;</span>
-        <img id="modalImg" src="">
       </div>
+    </section>
 
-      <div id="modal" class="modal hidden">
-          <span id="closeModal">&times;</span>
-          <img id="modalImg">
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">GET TO KNOW ME</span>
+          <h2>About <span>Me.</span></h2>
+          <p>
+            A little introduction about who I am and what I love to do.
+          </p>
         </div>
 
-      <section id="contact" class="fade-in">
-        <h3>Kontak</h3>
-        <div class="hero-card" style="margin-top:12px">
-          <form id="contactForm" action="https://formspree.io/f/xyzlkbbg" method="POST">
-            <label for="name">Nama</label>
-            <input name="name" id="name" placeholder="Nama kamu" required />
 
-            <label for="email">Email</label>
-            <input name="email" id="email" type="email" placeholder="example@mail.com" required />
+        <div class="about-layout">
 
-            <label for="message">Pesan</label>
-            <textarea name="message" id="message" rows="4" placeholder="Tulis pesan..." required></textarea>
+          <div class="about-main clay-card reveal">
 
-            <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
-              <button class="send" id="sendBtn">Kirim Pesan</button>
-              <div id="formMsg" class="muted" style="font-size:13px"></div>
+            <span class="about-greeting">HELLO THERE!</span>
+
+            <h3>
+              Turning ideas into
+              meaningful digital experiences.
+            </h3>
+
+            <p>
+              Nama saya Haya Rabbani Syabana, mahasiswa
+              Ilmu Komputer di Universitas Pembangunan
+              Nasional Veteran Jakarta.
+            </p>
+
+            <p>
+              Saya memiliki ketertarikan pada dunia teknologi,
+              khususnya pengembangan web dan desain UI/UX.
+              Saya menikmati proses mempelajari teknologi baru,
+              menulis kode, serta merancang tampilan antarmuka
+              yang menarik dan nyaman digunakan.
+            </p>
+
+            <p>
+              Bagi saya, setiap project merupakan kesempatan
+              untuk mengeksplorasi ide, mengembangkan kemampuan,
+              dan mendapatkan pengalaman baru.
+            </p>
+
+            <div class="about-interests">
+              <span>Web Development</span>
+              <span>UI/UX Design</span>
+              <span>Creative Ideas</span>
             </div>
-          </form>
-        </div>
-      </section>
-    </main>
 
-    <footer>
-      &copy; 2025 Haya Rabbani Syabana — Built with HTML, CSS & JS
-    </footer>
+          </div>
+
+
+          <div class="about-side reveal">
+
+            <div class="about-info-card clay-card">
+              <div class="info-icon">01</div>
+              <div>
+                <small>EDUCATION</small>
+                <h4>Computer Science</h4>
+                <p>UPN Veteran Jakarta</p>
+              </div>
+            </div>
+
+            <div class="about-info-card clay-card">
+              <div class="info-icon">02</div>
+              <div>
+                <small>FOCUS AREA</small>
+                <h4>Web Development</h4>
+                <p>Frontend & Backend</p>
+              </div>
+            </div>
+
+            <div class="about-info-card clay-card">
+              <div class="info-icon">03</div>
+              <div>
+                <small>INTEREST</small>
+                <h4>UI/UX Design</h4>
+                <p>Interface & User Experience</p>
+              </div>
+            </div>
+
+            <div class="about-quote clay-card">
+              <p>
+                "Always learning, always growing."
+              </p>
+              <span>MY PERSONAL PRINCIPLE</span>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">MY EXPERTISE</span>
+          <h2>Skills & <span>Tools.</span></h2>
+          <p>
+            Technologies and tools that I use to learn,
+            design, and develop digital projects.
+          </p>
+        </div>
+
+
+        <div class="skills-grid">
+
+          <!-- FRONTEND -->
+          <div class="skill-card clay-card reveal">
+
+            <div class="skill-icon">&lt;/&gt;</div>
+
+            <h3>Frontend Development</h3>
+
+            <p>
+              Membangun tampilan website yang responsif,
+              terstruktur, dan mudah digunakan.
+            </p>
+
+            <div class="skill-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Bootstrap</span>
+            </div>
+
+          </div>
+
+
+          <!-- BACKEND -->
+          <div class="skill-card clay-card reveal">
+
+            <div class="skill-icon">{ }</div>
+
+            <h3>Backend Development</h3>
+
+            <p>
+              Mengembangkan logika aplikasi,
+              pengolahan data, dan sistem berbasis web.
+            </p>
+
+            <div class="skill-list">
+              <span>PHP</span>
+              <span>Laravel</span>
+              <span>Python</span>
+              <span>C/C++</span>
+            </div>
+
+          </div>
+
+
+          <!-- UI UX -->
+          <div class="skill-card clay-card reveal">
+
+            <div class="skill-icon">UI</div>
+
+            <h3>UI/UX Design</h3>
+
+            <p>
+              Merancang tampilan antarmuka dan
+              pengalaman pengguna yang intuitif.
+            </p>
+
+            <div class="skill-list">
+              <span>Figma</span>
+              <span>Wireframing</span>
+              <span>Prototyping</span>
+              <span>UI Design</span>
+            </div>
+
+          </div>
+
+
+          <!-- TOOLS -->
+          <div class="skill-card clay-card reveal">
+
+            <div class="skill-icon">DEV</div>
+
+            <h3>Tools & Database</h3>
+
+            <p>
+              Menggunakan berbagai tools untuk
+              mendukung proses pengembangan project.
+            </p>
+
+            <div class="skill-list">
+              <span>GitHub</span>
+              <span>Git</span>
+              <span>VS Code</span>
+              <span>MySQL</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">MY RECENT WORKS</span>
+          <h2>Featured <span>Projects.</span></h2>
+          <p>
+            A collection of projects that represent my
+            learning journey and development experience.
+          </p>
+        </div>
+
+
+        <div class="projects-grid">
+
+
+          <!-- PROJECT 1 -->
+          <article class="project-card clay-card reveal">
+
+            <div class="project-preview">
+              <img src="img/project1.png"
+                alt="Portfolio Sederhana">
+
+              <span class="project-number">01</span>
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-category">PERSONAL WEBSITE</span>
+
+              <h3>Portfolio Sederhana</h3>
+
+              <p>
+                Website personal untuk memperkenalkan diri,
+                menampilkan keahlian, dan mendokumentasikan
+                project yang pernah dikerjakan.
+              </p>
+
+              <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a href="LINK_DEPLOY_1" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn primary">
+                  Live Demo ↗
+                </a>
+
+                <a href="LINK_GITHUB_1" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn secondary">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 2 -->
+          <article class="project-card clay-card reveal">
+
+            <div class="project-preview">
+              <img src="img/Project2.png"
+                alt="Hosting Web dan Cek Domain">
+
+              <span class="project-number">02</span>
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-category">WEB APPLICATION</span>
+
+              <h3>Hosting Web & Cek Domain</h3>
+
+              <p>
+                Aplikasi web untuk layanan hosting dan
+                pengecekan domain dengan antarmuka
+                yang mudah digunakan.
+              </p>
+
+              <div class="tech-stack">
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>Bootstrap</span>
+              </div>
+
+              <div class="project-links">
+                <a href="LINK_DEPLOY_2" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn primary">
+                  Live Demo ↗
+                </a>
+
+                <a href="LINK_GITHUB_2" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn secondary">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 3 -->
+          <article class="project-card clay-card reveal">
+
+            <div class="project-preview">
+              <img src="img/project3.png"
+                alt="Aplikasi To Do List">
+
+              <span class="project-number">03</span>
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-category">PRODUCTIVITY</span>
+
+              <h3>To Do List App</h3>
+
+              <p>
+                Aplikasi web untuk mencatat, mengelola,
+                dan menandai tugas harian agar aktivitas
+                lebih terorganisir.
+              </p>
+
+              <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Python</span>
+              </div>
+
+              <div class="project-links">
+                <a href="LINK_DEPLOY_3" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn primary">
+                  Live Demo ↗
+                </a>
+
+                <a href="LINK_GITHUB_3" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn secondary">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 4 -->
+          <article class="project-card clay-card reveal">
+
+            <div class="project-preview">
+              <img src="img/project4.png"
+                alt="Catatan Menabung">
+
+              <span class="project-number">04</span>
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-category">FINANCE TRACKER</span>
+
+              <h3>Catatan Menabung</h3>
+
+              <p>
+                Aplikasi web sederhana untuk mencatat
+                dan memantau perkembangan tabungan
+                serta target menabung.
+              </p>
+
+              <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Python</span>
+              </div>
+
+              <div class="project-links">
+                <a href="LINK_DEPLOY_4" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn primary">
+                  Live Demo ↗
+                </a>
+
+                <a href="LINK_GITHUB_4" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn secondary">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- PROJECT 5 -->
+          <article class="project-card clay-card reveal">
+
+            <div class="project-preview">
+              <img src="img/project5.png"
+                alt="E-Ticket SejukPool">
+
+              <span class="project-number">05</span>
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-category">TICKETING SYSTEM</span>
+
+              <h3>E-Ticket SejukPool</h3>
+
+              <p>
+                Sistem pemesanan tiket digital untuk
+                wisata kolam renang dengan proses
+                pemesanan yang lebih praktis.
+              </p>
+
+              <div class="tech-stack">
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>Bootstrap</span>
+              </div>
+
+              <div class="project-links">
+                <a href="LINK_DEPLOY_5" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn primary">
+                  Live Demo ↗
+                </a>
+
+                <a href="LINK_GITHUB_5" target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-btn secondary">
+                  GitHub ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery-section">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">PROJECT PREVIEWS</span>
+          <h2>Project <span>Gallery.</span></h2>
+          <p>
+            Additional previews and visual documentation
+            from my projects.
+          </p>
+        </div>
+
+
+        <div class="gallery-grid">
+
+          <button class="gallery-item" type="button">
+            <img src="img/project1.png" alt="Portfolio preview">
+            <span>Portfolio Website</span>
+          </button>
+
+          <button class="gallery-item" type="button">
+            <img src="img/Project2.png" alt="Hosting application preview">
+            <span>Hosting Web</span>
+          </button>
+
+          <button class="gallery-item" type="button">
+            <img src="img/project21.png" alt="Hosting project preview">
+            <span>Domain Checker</span>
+          </button>
+
+          <button class="gallery-item" type="button">
+            <img src="img/project3.png" alt="To Do List preview">
+            <span>To Do List</span>
+          </button>
+
+          <button class="gallery-item" type="button">
+            <img src="img/project4.png" alt="Savings application preview">
+            <span>Catatan Menabung</span>
+          </button>
+
+          <button class="gallery-item" type="button">
+            <img src="img/project5.png" alt="E-Ticket preview">
+            <span>E-Ticket SejukPool</span>
+          </button>
+
+          <button class="gallery-item" type="button">
+            <img src="img/project51.png" alt="E-Ticket additional preview">
+            <span>SejukPool Preview</span>
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">GET IN TOUCH</span>
+          <h2>Let's Work <span>Together.</span></h2>
+          <p>
+            Have a project, collaboration, or just want
+            to say hello? Feel free to contact me.
+          </p>
+        </div>
+
+
+        <div class="contact-layout">
+
+          <div class="contact-info clay-card reveal">
+
+            <h3>Let's connect!</h3>
+
+            <p>
+              Saya terbuka untuk berdiskusi,
+              berbagi ide, dan mendapatkan pengalaman
+              baru melalui berbagai kesempatan.
+            </p>
+
+            <div class="contact-detail">
+              <span class="contact-icon">01</span>
+              <div>
+                <small>Email</small>
+                <a href="mailto:EMAIL_KAMU">EMAIL_KAMU</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-icon">02</span>
+              <div>
+                <small>GitHub</small>
+                <a href="LINK_GITHUB" target="_blank"
+                  rel="noopener noreferrer">Visit GitHub Profile</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-icon">03</span>
+              <div>
+                <small>LinkedIn</small>
+                <a href="LINK_LINKEDIN" target="_blank"
+                  rel="noopener noreferrer">Visit LinkedIn Profile</a>
+              </div>
+            </div>
+
+          </div>
+
+
+          <div class="contact-form-card clay-card reveal">
+
+            <form id="contactForm"
+              action="https://formspree.io/f/xyzlkbbg"
+              method="POST">
+
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name"
+                placeholder="Enter your name" required>
+
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message"
+                rows="5" placeholder="Write your message..."
+                required></textarea>
+
+              <button type="submit" id="sendBtn"
+                class="btn btn-primary send-btn">
+                Send Message <span>↗</span>
+              </button>
+
+              <p id="formMsg" class="form-message"
+                aria-live="polite"></p>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+
+      <a href="#home" class="brand">
+        <span class="brand-logo">HR</span>
+        <span>Haya Rabbani<span class="purple-text">.</span></span>
+      </a>
+
+      <p>
+        Designed & Developed by Haya Rabbani Syabana
+      </p>
+
+      <span class="copyright">
+        © 2026 All Rights Reserved.
+      </span>
+
+    </div>
+  </footer>
+
+
+  <!-- IMAGE MODAL -->
+  <div class="image-modal hidden" id="imgModal"
+    role="dialog" aria-modal="true"
+    aria-label="Project image preview">
+
+    <button class="modal-close" id="closeModal"
+      aria-label="Close image preview">
+      &times;
+    </button>
+
+    <img src="" id="modalImg" alt="Project preview">
+
   </div>
 
+
   <script src="script.js"></script>
+
 </body>
 </html>
