@@ -3,72 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Haya Rabbani Syabana | Portfolio</title>
-
   <meta name="description" content="Personal portfolio Haya Rabbani Syabana, Computer Science Student interested in Web Development and UI/UX Design.">
+  <meta name="theme-color" content="#f5f1fb">
+  <title>Haya Rabbani Syabana | Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
   <!-- NAVBAR -->
   <header class="header">
     <div class="container navbar">
-
       <a href="#home" class="brand">
         <span class="brand-logo">HR</span>
         <span>Haya Rabbani Syabana<span class="purple-text">.</span></span>
       </a>
 
-      <nav id="mainNav">
+      <nav id="mainNav" aria-label="Main navigation">
         <a href="#home" class="nav-link active">Home</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
       <a href="#contact" class="nav-contact">Let's Talk</a>
 
-      <button class="menu-btn" aria-label="Buka menu"
-        aria-expanded="false" aria-controls="mainNav">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav" type="button">
+        <span></span><span></span><span></span>
       </button>
-
     </div>
   </header>
 
-
   <main>
-
     <!-- HERO -->
     <section id="home" class="hero section">
-
       <div class="container hero-layout">
-
         <div class="hero-content reveal">
-
-          <span class="hero-label">
-            WELCOME TO MY PERSONAL PORTFOLIO
-          </span>
-
-          <h1>
-            Hello, I'm
-            <span class="gradient-text">Haya Rabbani Syabana</span>
-          </h1>
-
-          <h2>
-            Web Developer <span class="and-text">-</span> System Analyst <span class="and-text">-</span>
-            UI/UX Design Enthusiast
-          </h2>
+          <span class="hero-label">WELCOME TO MY PERSONAL PORTFOLIO</span>
+          <h1>Hello, I'm <span class="gradient-text">Haya Rabbani Syabana</span></h1>
+          <h2>Web Developer <span class="and-text">-</span> System Analyst <span class="and-text">-</span> UI/UX Design Enthusiast</h2>
 
           <p class="hero-description">
             Saya tertarik dengan dunia pemrograman dan desain UI/UX.
@@ -78,115 +57,66 @@
           </p>
 
           <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">
-              Explore My Projects <span>↗</span>
-            </a>
-
-            <a href="#contact" class="btn btn-secondary">
-              Contact Me
-            </a>
+            <a href="#projects" class="btn btn-primary">Explore My Projects <span>↗</span></a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
           </div>
 
           <div class="hero-social">
             <span>Find me on</span>
-
-            <a href="LINK_GITHUB" target="_blank"
-              rel="noopener noreferrer">GitHub</a>
-
-            <a href="LINK_LINKEDIN" target="_blank"
-              rel="noopener noreferrer">LinkedIn</a>
+            <a href="LINK_GITHUB" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="LINK_LINKEDIN" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
-
         </div>
 
-
         <div class="hero-visual reveal">
-
           <div class="visual-decoration decoration-one"></div>
           <div class="visual-decoration decoration-two"></div>
 
           <div class="profile-card clay-card">
-
             <div class="profile-top">
               <span class="status-dot"></span>
               <span>Available for Learning & Collaboration</span>
             </div>
-
             <div class="profile-image">
               <img src="img/saya.jpg" alt="Foto Haya Rabbani Syabana">
             </div>
-
             <h3>Haya Rabbani Syabana</h3>
-
             <p>Computer Science Student</p>
-
             <div class="profile-divider"></div>
-
-            <div class="profile-info">
-              <span>Based in</span>
-              <strong>Indonesia</strong>
-            </div>
-
-            <div class="profile-info">
-              <span>Focus</span>
-              <strong>Web & UI/UX</strong>
-            </div>
-
+            <div class="profile-info"><span>Based in</span><strong>Indonesia</strong></div>
+            <div class="profile-info"><span>Focus</span><strong>Web & UI/UX</strong></div>
           </div>
 
           <div class="floating-card floating-one">
             <span class="floating-icon">01</span>
-            <div>
-              <strong>Creative</strong>
-              <small>Design & Ideas</small>
-            </div>
+            <div><strong>Creative</strong><small>Design & Ideas</small></div>
           </div>
-
           <div class="floating-card floating-two">
             <span class="floating-icon">02</span>
-            <div>
-              <strong>Developer</strong>
-              <small>Building Projects</small>
-            </div>
+            <div><strong>Developer</strong><small>Building Projects</small></div>
           </div>
-
         </div>
-
       </div>
     </section>
 
-
     <!-- ABOUT -->
     <section id="about" class="section about-section">
-
       <div class="container">
-
         <div class="section-heading reveal">
           <span class="section-label">GET TO KNOW ME</span>
           <h2>About <span>Me.</span></h2>
-          <p>
-            A little introduction about who I am and what I love to do.
-          </p>
+          <p>A little introduction about who I am and what I love to do.</p>
         </div>
 
-
         <div class="about-layout">
-
           <div class="about-main clay-card reveal">
-
             <span class="about-greeting">HELLO THERE!</span>
-
-            <h3>
-              Turning ideas into
-              meaningful digital experiences.
-            </h3>
-
+            <h3>Turning ideas into meaningful digital experiences.</h3>
             <p>
               Nama saya Haya Rabbani Syabana, mahasiswa
               Ilmu Komputer di Universitas Pembangunan
               Nasional Veteran Jakarta.
             </p>
-
             <p>
               Saya memiliki ketertarikan pada dunia teknologi,
               khususnya pengembangan web dan desain UI/UX.
@@ -194,617 +124,346 @@
               menulis kode, serta merancang tampilan antarmuka
               yang menarik dan nyaman digunakan.
             </p>
-
             <p>
               Bagi saya, setiap project merupakan kesempatan
               untuk mengeksplorasi ide, mengembangkan kemampuan,
               dan mendapatkan pengalaman baru.
             </p>
-
             <div class="about-interests">
-              <span>Web Development</span>
-              <span>UI/UX Design</span>
-              <span>Creative Ideas</span>
+              <span>Web Development</span><span>UI/UX Design</span><span>Creative Ideas</span>
             </div>
-
           </div>
-
 
           <div class="about-side reveal">
-
             <div class="about-info-card clay-card">
               <div class="info-icon">01</div>
-              <div>
-                <small>EDUCATION</small>
-                <h4>Computer Science</h4>
-                <p>UPN Veteran Jakarta</p>
-              </div>
+              <div><small>EDUCATION</small><h4>Computer Science</h4><p>UPN Veteran Jakarta</p></div>
             </div>
-
             <div class="about-info-card clay-card">
               <div class="info-icon">02</div>
-              <div>
-                <small>FOCUS AREA</small>
-                <h4>Web Development</h4>
-                <p>Frontend & Backend</p>
-              </div>
+              <div><small>FOCUS AREA</small><h4>Web Development</h4><p>Frontend & Backend</p></div>
             </div>
-
             <div class="about-info-card clay-card">
               <div class="info-icon">03</div>
-              <div>
-                <small>INTEREST</small>
-                <h4>UI/UX Design</h4>
-                <p>Interface & User Experience</p>
-              </div>
+              <div><small>INTEREST</small><h4>UI/UX Design</h4><p>Interface & User Experience</p></div>
             </div>
-
             <div class="about-quote clay-card">
-              <p>
-                "Always learning, always growing."
-              </p>
+              <p>"Always learning, always growing."</p>
               <span>MY PERSONAL PRINCIPLE</span>
             </div>
-
           </div>
-
         </div>
       </div>
     </section>
-
 
     <!-- SKILLS -->
     <section id="skills" class="section skills-section">
-
       <div class="container">
-
         <div class="section-heading reveal">
           <span class="section-label">MY EXPERTISE</span>
           <h2>Skills & <span>Tools.</span></h2>
-          <p>
-            Technologies and tools that I use to learn,
-            design, and develop digital projects.
-          </p>
+          <p>Technologies and tools that I use to learn, design, and develop digital projects.</p>
         </div>
-
 
         <div class="skills-grid">
-
-          <!-- FRONTEND -->
           <div class="skill-card clay-card reveal">
-
             <div class="skill-icon">&lt;/&gt;</div>
-
             <h3>Frontend Development</h3>
-
-            <p>
-              Membangun tampilan website yang responsif,
-              terstruktur, dan mudah digunakan.
-            </p>
-
-            <div class="skill-list">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-            </div>
-
+            <p>Membangun tampilan website yang responsif, terstruktur, dan mudah digunakan.</p>
+            <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
           </div>
 
-
-          <!-- BACKEND -->
           <div class="skill-card clay-card reveal">
-
             <div class="skill-icon">{ }</div>
-
             <h3>Backend Development</h3>
-
-            <p>
-              Mengembangkan logika aplikasi,
-              pengolahan data, dan sistem berbasis web.
-            </p>
-
-            <div class="skill-list">
-              <span>PHP</span>
-              <span>Laravel</span>
-              <span>Python</span>
-              <span>C/C++</span>
-            </div>
-
+            <p>Mengembangkan logika aplikasi, pengolahan data, dan sistem berbasis web.</p>
+            <div class="skill-list"><span>PHP</span><span>Laravel</span><span>Python</span><span>C/C++</span></div>
           </div>
 
-
-          <!-- UI UX -->
           <div class="skill-card clay-card reveal">
-
             <div class="skill-icon">UI</div>
-
             <h3>UI/UX Design</h3>
-
-            <p>
-              Merancang tampilan antarmuka dan
-              pengalaman pengguna yang intuitif.
-            </p>
-
-            <div class="skill-list">
-              <span>Figma</span>
-              <span>Wireframing</span>
-              <span>Prototyping</span>
-              <span>UI Design</span>
-            </div>
-
+            <p>Merancang tampilan antarmuka dan pengalaman pengguna yang intuitif.</p>
+            <div class="skill-list"><span>Figma</span><span>Wireframing</span><span>Prototyping</span><span>UI Design</span></div>
           </div>
 
-
-          <!-- TOOLS -->
           <div class="skill-card clay-card reveal">
-
             <div class="skill-icon">DEV</div>
-
             <h3>Tools & Database</h3>
-
-            <p>
-              Menggunakan berbagai tools untuk
-              mendukung proses pengembangan project.
-            </p>
-
-            <div class="skill-list">
-              <span>GitHub</span>
-              <span>Git</span>
-              <span>VS Code</span>
-              <span>MySQL</span>
-            </div>
-
+            <p>Menggunakan berbagai tools untuk mendukung proses pengembangan project.</p>
+            <div class="skill-list"><span>GitHub</span><span>Git</span><span>VS Code</span><span>MySQL</span></div>
           </div>
-
         </div>
-
       </div>
     </section>
 
-
-    <!-- PROJECTS -->
+    <!-- PROJECTS: HORIZONTAL SLIDER, NO PROJECT PHOTOS -->
     <section id="projects" class="section projects-section">
-
       <div class="container">
-
         <div class="section-heading reveal">
           <span class="section-label">MY RECENT WORKS</span>
           <h2>Featured <span>Projects.</span></h2>
-          <p>
-            A collection of projects that represent my
-            learning journey and development experience.
-          </p>
+          <p>A collection of projects that represent my learning journey and development experience.</p>
         </div>
 
-
-        <div class="projects-grid">
-
-
-          <!-- PROJECT 1 -->
-          <article class="project-card clay-card reveal">
-
-            <div class="project-preview">
-              <img src="img/project1.png"
-                alt="Portfolio Sederhana">
-
-              <span class="project-number">01</span>
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-category">PERSONAL WEBSITE</span>
-
-              <h3>Portfolio Sederhana</h3>
-
-              <p>
-                Website personal untuk memperkenalkan diri,
-                menampilkan keahlian, dan mendokumentasikan
-                project yang pernah dikerjakan.
-              </p>
-
-              <div class="tech-stack">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
+        <div class="projects-slider-wrap reveal">
+          <div class="projects-grid" id="projectSlider" aria-label="Project list">
+            <article class="project-card clay-card">
+              <div class="project-content">
+                <span class="project-category">PERSONAL WEBSITE</span>
+                <h3>Portfolio Sederhana</h3>
+                <p>Website personal untuk memperkenalkan diri, menampilkan keahlian, dan mendokumentasikan project yang pernah dikerjakan.</p>
+                <div class="tech-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-links">
+                  <a href="LINK_DEPLOY_1" target="_blank" rel="noopener noreferrer" class="project-btn primary">Live Demo ↗</a>
+                  <a href="LINK_GITHUB_1" target="_blank" rel="noopener noreferrer" class="project-btn secondary">GitHub ↗</a>
+                </div>
               </div>
+            </article>
 
-              <div class="project-links">
-                <a href="LINK_DEPLOY_1" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn primary">
-                  Live Demo ↗
-                </a>
-
-                <a href="LINK_GITHUB_1" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn secondary">
-                  GitHub ↗
-                </a>
+            <article class="project-card clay-card">
+              <div class="project-content">
+                <span class="project-category">WEB APPLICATION</span>
+                <h3>Hosting Web & Cek Domain</h3>
+                <p>Aplikasi web untuk layanan hosting dan pengecekan domain dengan antarmuka yang mudah digunakan.</p>
+                <div class="tech-stack"><span>Laravel</span><span>PHP</span><span>Bootstrap</span></div>
+                <div class="project-links">
+                  <a href="LINK_DEPLOY_2" target="_blank" rel="noopener noreferrer" class="project-btn primary">Live Demo ↗</a>
+                  <a href="LINK_GITHUB_2" target="_blank" rel="noopener noreferrer" class="project-btn secondary">GitHub ↗</a>
+                </div>
               </div>
+            </article>
 
-            </div>
-          </article>
-
-
-          <!-- PROJECT 2 -->
-          <article class="project-card clay-card reveal">
-
-            <div class="project-preview">
-              <img src="img/Project2.png"
-                alt="Hosting Web dan Cek Domain">
-
-              <span class="project-number">02</span>
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-category">WEB APPLICATION</span>
-
-              <h3>Hosting Web & Cek Domain</h3>
-
-              <p>
-                Aplikasi web untuk layanan hosting dan
-                pengecekan domain dengan antarmuka
-                yang mudah digunakan.
-              </p>
-
-              <div class="tech-stack">
-                <span>Laravel</span>
-                <span>PHP</span>
-                <span>Bootstrap</span>
+            <article class="project-card clay-card">
+              <div class="project-content">
+                <span class="project-category">PRODUCTIVITY</span>
+                <h3>To Do List App</h3>
+                <p>Aplikasi web untuk mencatat, mengelola, dan menandai tugas harian agar aktivitas lebih terorganisir.</p>
+                <div class="tech-stack"><span>HTML</span><span>CSS</span><span>Python</span></div>
+                <div class="project-links">
+                  <a href="LINK_DEPLOY_3" target="_blank" rel="noopener noreferrer" class="project-btn primary">Live Demo ↗</a>
+                  <a href="LINK_GITHUB_3" target="_blank" rel="noopener noreferrer" class="project-btn secondary">GitHub ↗</a>
+                </div>
               </div>
+            </article>
 
-              <div class="project-links">
-                <a href="LINK_DEPLOY_2" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn primary">
-                  Live Demo ↗
-                </a>
-
-                <a href="LINK_GITHUB_2" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn secondary">
-                  GitHub ↗
-                </a>
+            <article class="project-card clay-card">
+              <div class="project-content">
+                <span class="project-category">FINANCE TRACKER</span>
+                <h3>Catatan Menabung</h3>
+                <p>Aplikasi web sederhana untuk mencatat dan memantau perkembangan tabungan serta target menabung.</p>
+                <div class="tech-stack"><span>HTML</span><span>CSS</span><span>Python</span></div>
+                <div class="project-links">
+                  <a href="LINK_DEPLOY_4" target="_blank" rel="noopener noreferrer" class="project-btn primary">Live Demo ↗</a>
+                  <a href="LINK_GITHUB_4" target="_blank" rel="noopener noreferrer" class="project-btn secondary">GitHub ↗</a>
+                </div>
               </div>
+            </article>
 
-            </div>
-          </article>
-
-
-          <!-- PROJECT 3 -->
-          <article class="project-card clay-card reveal">
-
-            <div class="project-preview">
-              <img src="img/project3.png"
-                alt="Aplikasi To Do List">
-
-              <span class="project-number">03</span>
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-category">PRODUCTIVITY</span>
-
-              <h3>To Do List App</h3>
-
-              <p>
-                Aplikasi web untuk mencatat, mengelola,
-                dan menandai tugas harian agar aktivitas
-                lebih terorganisir.
-              </p>
-
-              <div class="tech-stack">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>Python</span>
+            <article class="project-card clay-card">
+              <div class="project-content">
+                <span class="project-category">TICKETING SYSTEM</span>
+                <h3>E-Ticket SejukPool</h3>
+                <p>Sistem pemesanan tiket digital untuk wisata kolam renang dengan proses pemesanan yang lebih praktis.</p>
+                <div class="tech-stack"><span>Laravel</span><span>PHP</span><span>Bootstrap</span></div>
+                <div class="project-links">
+                  <a href="LINK_DEPLOY_5" target="_blank" rel="noopener noreferrer" class="project-btn primary">Live Demo ↗</a>
+                  <a href="LINK_GITHUB_5" target="_blank" rel="noopener noreferrer" class="project-btn secondary">GitHub ↗</a>
+                </div>
               </div>
+            </article>
+          </div>
 
-              <div class="project-links">
-                <a href="LINK_DEPLOY_3" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn primary">
-                  Live Demo ↗
-                </a>
-
-                <a href="LINK_GITHUB_3" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn secondary">
-                  GitHub ↗
-                </a>
-              </div>
-
-            </div>
-          </article>
-
-
-          <!-- PROJECT 4 -->
-          <article class="project-card clay-card reveal">
-
-            <div class="project-preview">
-              <img src="img/project4.png"
-                alt="Catatan Menabung">
-
-              <span class="project-number">04</span>
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-category">FINANCE TRACKER</span>
-
-              <h3>Catatan Menabung</h3>
-
-              <p>
-                Aplikasi web sederhana untuk mencatat
-                dan memantau perkembangan tabungan
-                serta target menabung.
-              </p>
-
-              <div class="tech-stack">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>Python</span>
-              </div>
-
-              <div class="project-links">
-                <a href="LINK_DEPLOY_4" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn primary">
-                  Live Demo ↗
-                </a>
-
-                <a href="LINK_GITHUB_4" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn secondary">
-                  GitHub ↗
-                </a>
-              </div>
-
-            </div>
-          </article>
-
-
-          <!-- PROJECT 5 -->
-          <article class="project-card clay-card reveal">
-
-            <div class="project-preview">
-              <img src="img/project5.png"
-                alt="E-Ticket SejukPool">
-
-              <span class="project-number">05</span>
-            </div>
-
-            <div class="project-content">
-
-              <span class="project-category">TICKETING SYSTEM</span>
-
-              <h3>E-Ticket SejukPool</h3>
-
-              <p>
-                Sistem pemesanan tiket digital untuk
-                wisata kolam renang dengan proses
-                pemesanan yang lebih praktis.
-              </p>
-
-              <div class="tech-stack">
-                <span>Laravel</span>
-                <span>PHP</span>
-                <span>Bootstrap</span>
-              </div>
-
-              <div class="project-links">
-                <a href="LINK_DEPLOY_5" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn primary">
-                  Live Demo ↗
-                </a>
-
-                <a href="LINK_GITHUB_5" target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-btn secondary">
-                  GitHub ↗
-                </a>
-              </div>
-
-            </div>
-          </article>
-
+          <div class="project-slider-controls" aria-label="Project slider controls">
+            <button class="project-arrow" id="projectPrev" type="button" aria-label="Project sebelumnya">‹</button>
+            <button class="project-arrow" id="projectNext" type="button" aria-label="Project berikutnya">›</button>
+          </div>
         </div>
       </div>
     </section>
 
-
-    <!-- GALLERY -->
-    <section id="gallery" class="section gallery-section">
-
+    <!-- ORGANIZATION, COMMITTEE, WORK & INTERNSHIP EXPERIENCE -->
+    <section class="section experience-section" id="experience">
       <div class="container">
-
         <div class="section-heading reveal">
-          <span class="section-label">PROJECT PREVIEWS</span>
-          <h2>Project <span>Gallery.</span></h2>
-          <p>
-            Additional previews and visual documentation
-            from my projects.
-          </p>
+          <span class="section-label">MY JOURNEY</span>
+          <h2>Experience <span>& Contributions.</span></h2>
+          <p>Organizational activities, committees, internships, and work experiences.</p>
         </div>
 
+        <div class="experience-grid">
+          <article class="experience-card clay-card reveal">
+            <div class="experience-top">
+              <span class="experience-category">Organization</span>
+              <span class="experience-date">[Tahun]</span>
+            </div>
+            <h3>Staff Departemen Humas</h3>
+            <h4>FORMASIKIP UPNVJ</h4>
+            <p>[Tuliskan tanggung jawab dan kontribusi selama menjadi staff Departemen Humas.]</p>
+          </article>
 
-        <div class="gallery-grid">
+          <article class="experience-card clay-card reveal">
+            <div class="experience-top">
+              <span class="experience-category leadership">Leadership</span>
+              <span class="experience-date">[Tahun]</span>
+            </div>
+            <h3>Project Officer</h3>
+            <h4>RATHER 5.0 — FORMASIKIP UPNVJ</h4>
+            <p>[Tuliskan pengalaman memimpin tim, mengoordinasikan persiapan, dan pelaksanaan acara.]</p>
+          </article>
 
-          <button class="gallery-item" type="button">
-            <img src="img/project1.png" alt="Portfolio preview">
-            <span>Portfolio Website</span>
-          </button>
+          <article class="experience-card clay-card reveal">
+            <div class="experience-top">
+              <span class="experience-category committee">Committee</span>
+              <span class="experience-date">[Tahun]</span>
+            </div>
+            <h3>Staff Divisi Humas</h3>
+            <h4>Piala Rektor</h4>
+            <p>[Tuliskan kontribusi dalam komunikasi, publikasi, dan koordinasi kegiatan.]</p>
+          </article>
 
-          <button class="gallery-item" type="button">
-            <img src="img/Project2.png" alt="Hosting application preview">
-            <span>Hosting Web</span>
-          </button>
+          <article class="experience-card clay-card reveal">
+            <div class="experience-top">
+              <span class="experience-category">Organization</span>
+              <span class="experience-date">[Tahun]</span>
+            </div>
+            <h3>Anggota</h3>
+            <h4>KSM Robotika</h4>
+            <p>[Tuliskan kegiatan, pengalaman belajar, dan keterlibatan dalam KSM Robotika.]</p>
+          </article>
 
-          <button class="gallery-item" type="button">
-            <img src="img/project21.png" alt="Hosting project preview">
-            <span>Domain Checker</span>
-          </button>
+          <article class="experience-card clay-card reveal">
+            <div class="experience-top">
+              <span class="experience-category">Internship</span>
+              <span class="experience-date">[Tahun]</span>
+            </div>
+            <h3>[Posisi Magang]</h3>
+            <h4>[Nama Perusahaan / Instansi]</h4>
+            <p>[Tambahkan bagian ini jika memiliki pengalaman magang. Jika belum, kartu ini bisa dihapus.]</p>
+          </article>
 
-          <button class="gallery-item" type="button">
-            <img src="img/project3.png" alt="To Do List preview">
-            <span>To Do List</span>
-          </button>
-
-          <button class="gallery-item" type="button">
-            <img src="img/project4.png" alt="Savings application preview">
-            <span>Catatan Menabung</span>
-          </button>
-
-          <button class="gallery-item" type="button">
-            <img src="img/project5.png" alt="E-Ticket preview">
-            <span>E-Ticket SejukPool</span>
-          </button>
-
-          <button class="gallery-item" type="button">
-            <img src="img/project51.png" alt="E-Ticket additional preview">
-            <span>SejukPool Preview</span>
-          </button>
-
+          <article class="experience-card clay-card reveal">
+            <div class="experience-top">
+              <span class="experience-category">Work Experience</span>
+              <span class="experience-date">[Tahun]</span>
+            </div>
+            <h3>[Posisi Pekerjaan]</h3>
+            <h4>[Nama Perusahaan / Instansi]</h4>
+            <p>[Tambahkan bagian ini jika memiliki pengalaman kerja. Jika belum, kartu ini bisa dihapus.]</p>
+          </article>
         </div>
-
       </div>
     </section>
 
+    <!-- CERTIFICATIONS -->
+    <section class="section certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">LEARNING & DEVELOPMENT</span>
+          <h2>Certifications <span>& Courses.</span></h2>
+          <p>Sertifikasi, pelatihan, dan course yang pernah diikuti.</p>
+        </div>
+
+        <div class="certification-grid">
+          <article class="certification-card reveal">
+            <div class="certification-top">
+              <span class="certification-type">CERTIFICATE</span>
+              <span class="certification-year">[Tahun]</span>
+            </div>
+            <div>
+              <h3>[Nama Sertifikasi / Pelatihan]</h3>
+              <p>[Nama penyelenggara atau platform]</p>
+            </div>
+            <span class="certification-placeholder">[Tambahkan link sertifikat jika tersedia]</span>
+          </article>
+
+          <article class="certification-card reveal">
+            <div class="certification-top">
+              <span class="certification-type">COURSE</span>
+              <span class="certification-year">[Tahun]</span>
+            </div>
+            <div>
+              <h3>[Nama Course / Kelas]</h3>
+              <p>[Nama penyelenggara atau platform]</p>
+            </div>
+            <span class="certification-placeholder">[Tambahkan link sertifikat jika tersedia]</span>
+          </article>
+
+          <article class="certification-card reveal">
+            <div class="certification-top">
+              <span class="certification-type">WORKSHOP</span>
+              <span class="certification-year">[Tahun]</span>
+            </div>
+            <div>
+              <h3>[Nama Workshop / Seminar]</h3>
+              <p>[Nama penyelenggara]</p>
+            </div>
+            <span class="certification-placeholder">[Tambahkan link sertifikat jika tersedia]</span>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section contact-section">
-
       <div class="container">
-
         <div class="section-heading reveal">
           <span class="section-label">GET IN TOUCH</span>
           <h2>Let's Work <span>Together.</span></h2>
-          <p>
-            Have a project, collaboration, or just want
-            to say hello? Feel free to contact me.
-          </p>
+          <p>Have a project, collaboration, or just want to say hello? Feel free to contact me.</p>
         </div>
 
-
         <div class="contact-layout">
-
           <div class="contact-info clay-card reveal">
-
             <h3>Let's connect!</h3>
-
-            <p>
-              Saya terbuka untuk berdiskusi,
-              berbagi ide, dan mendapatkan pengalaman
-              baru melalui berbagai kesempatan.
-            </p>
+            <p>Saya terbuka untuk berdiskusi, berbagi ide, dan mendapatkan pengalaman baru melalui berbagai kesempatan.</p>
 
             <div class="contact-detail">
               <span class="contact-icon">01</span>
-              <div>
-                <small>Email</small>
-                <a href="mailto:EMAIL_KAMU">EMAIL_KAMU</a>
-              </div>
+              <div><small>Email</small><a href="mailto:EMAIL_KAMU">EMAIL_KAMU</a></div>
             </div>
-
             <div class="contact-detail">
               <span class="contact-icon">02</span>
-              <div>
-                <small>GitHub</small>
-                <a href="LINK_GITHUB" target="_blank"
-                  rel="noopener noreferrer">Visit GitHub Profile</a>
-              </div>
+              <div><small>GitHub</small><a href="LINK_GITHUB" target="_blank" rel="noopener noreferrer">Visit GitHub Profile</a></div>
             </div>
-
             <div class="contact-detail">
               <span class="contact-icon">03</span>
-              <div>
-                <small>LinkedIn</small>
-                <a href="LINK_LINKEDIN" target="_blank"
-                  rel="noopener noreferrer">Visit LinkedIn Profile</a>
-              </div>
+              <div><small>LinkedIn</small><a href="LINK_LINKEDIN" target="_blank" rel="noopener noreferrer">Visit LinkedIn Profile</a></div>
             </div>
-
           </div>
-
 
           <div class="contact-form-card clay-card reveal">
-
-            <form id="contactForm"
-              action="https://formspree.io/f/xyzlkbbg"
-              method="POST">
-
+            <form id="contactForm" action="https://formspree.io/f/xyzlkbbg" method="POST">
               <label for="name">Your Name</label>
-              <input type="text" id="name" name="name"
-                placeholder="Enter your name" required>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
               <label for="email">Email Address</label>
-              <input type="email" id="email" name="email"
-                placeholder="Enter your email" required>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
               <label for="message">Your Message</label>
-              <textarea id="message" name="message"
-                rows="5" placeholder="Write your message..."
-                required></textarea>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
 
-              <button type="submit" id="sendBtn"
-                class="btn btn-primary send-btn">
-                Send Message <span>↗</span>
-              </button>
-
-              <p id="formMsg" class="form-message"
-                aria-live="polite"></p>
-
+              <button type="submit" id="sendBtn" class="btn btn-primary send-btn">Send Message <span>↗</span></button>
+              <p id="formMsg" class="form-message" aria-live="polite"></p>
             </form>
-
           </div>
-
         </div>
-
       </div>
     </section>
-
   </main>
-
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-content">
-
       <a href="#home" class="brand">
         <span class="brand-logo">HR</span>
         <span>Haya Rabbani<span class="purple-text">.</span></span>
       </a>
-
-      <p>
-        Designed & Developed by Haya Rabbani Syabana
-      </p>
-
-      <span class="copyright">
-        © 2026 All Rights Reserved.
-      </span>
-
+      <p>Designed & Developed by Haya Rabbani Syabana</p>
+      <span class="copyright">© 2026 All Rights Reserved.</span>
     </div>
   </footer>
 
-
-  <!-- IMAGE MODAL -->
-  <div class="image-modal hidden" id="imgModal"
-    role="dialog" aria-modal="true"
-    aria-label="Project image preview">
-
-    <button class="modal-close" id="closeModal"
-      aria-label="Close image preview">
-      &times;
-    </button>
-
-    <img src="" id="modalImg" alt="Project preview">
-
-  </div>
-
-
   <script src="script.js"></script>
-
 </body>
 </html>
